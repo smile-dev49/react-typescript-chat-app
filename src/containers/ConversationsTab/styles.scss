@@ -1,0 +1,12 @@
+.conversations-tab {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  .ant-btn {
+    position: relative;
+    margin: auto -1px -1px -1px;
+    padding: 16px 0;
+    height: 56px;
+    z-index: 100;
+  }
+}
